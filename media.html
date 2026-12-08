@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Savoria Restaurant</title>
+<style> 
+body{ 
+  margin: 0; 
+  background-color:#2E2E2E;
+} 
+header{ 
+  width:100%; 
+  height:180px; 
+  background-color: #1A1A1A; 
+  font-size: 25px; 
+  border:2px solid #D4AF37; 
+  color:#dbab0d; 
+  font-family: 'Arial', serif; 
+  margin-top: 5px; 
+}
+#img{ 
+  mix-blend-mode: lighten; 
+}
+nav{ 
+  width:100%; 
+  height:50px; 
+  background-color:#1A1A1A; 
+  border:2px solid #D4AF37; 
+  margin-top: 5px;
+}
+main{ 
+  width:100%; 
+  min-height:800px; 
+  background-color:#1A1A1A; 
+  border:2px solid #D4AF37; 
+  margin-top: 5px; 
+  font-size: 25px; 
+  color:#D4AF37; 
+  font-family: 'arial', serif; 
+  padding: 20px;
+  box-sizing: border-box;
+}
+.articles { 
+  width: 70%; 
+}
+article{ 
+  width:95%; 
+  height: 390px; 
+  background-color:#FFF8E7; 
+  border:2px solid #D4AF37; 
+  color:#B8860B; 
+  padding:10px; 
+  margin-top: 5px; 
+  font-family: 'arial', serif; 
+}
+aside{ 
+  width:400px; 
+  background-color:#1A1A1A; 
+  border:2px solid #D4AF37; 
+  color:#dbab0d; 
+  padding:10px; 
+  height: 809px; 
+  margin-top: 5px; 
+  font-family: 'arial', serif; 
+}
+footer{ 
+  width: 100%; 
+  height:100px; 
+  background-color:#1A1A1A; 
+  border:2px solid #D4AF37; 
+  color:#dbab0d; 
+  font-family: 'arial', serif; 
+  padding-top: 0; 
+  margin-top: 5px; 
+  text-align: center;
+}
+.content-wrapper { 
+  display: flex; 
+  align-items: flex-start; 
+}
+input{ 
+  background-color: #EAEAEA; 
+  border-bottom: 2px solid #D4AF37; 
+  border-top: none; 
+  border-left: none; 
+  border-right: none; 
+  border-radius: 15px; 
+  padding: 5px 10px;
+}
+select{ 
+  background-color: #EAEAEA; 
+  border-radius: 15px; 
+  border-bottom: 2px solid #D4AF37; 
+  border-top: none; 
+  border-left: none; 
+  border-right: none; 
+}
+
+.media-section {
+  width: 90%;
+  margin: 20px auto;
+  background-color: #FFF8E7;
+  border: 2px solid #D4AF37;
+  border-radius: 10px;
+  padding: 30px;
+  color: #1A1A1A;
+}
+.media-section h2 {
+  text-align: center;
+  color: #B8860B;
+  font-size: 32px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #D4AF37;
+  padding-bottom: 10px;
+}
+.contact-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.contact-card {
+  background-color: #1A1A1A;
+  color: #D4AF37;
+  border: 2px solid #D4AF37;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+}
+.contact-card img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+.contact-card a {
+  color: #dbab0d;
+  text-decoration: none;
+  font-size: 18px;
+
+}
+
+.sched{ 
+  width: 100%; 
+  height: 350px; 
+  background-color: #1A1A1A; 
+  border:2px solid #D4AF37; 
+  margin-top: 5px; 
+  color:#D4AF37; 
+}
+.sched table{ 
+  border-collapse: collapse; 
+}
+.sched th{ 
+  color: white; 
+}
+label{ 
+  font-size: 20px; 
+}
+</style>
+</head>
+<body>
+
+<header> 
+  <table> 
+    <tr> 
+      <th width="500px"><img src="images/srlogo2.jpg" alt="this is logo" width="150px" height="150px" id="img"></th> 
+      <th>
+        <center><i><h1>Savoria Restaurant</i></h1></center> 
+        <center><h5 style="color:#FFF8E7;">GOOD FOOD, GREAT MOMENTS</h5></center>
+      </th> 
+    </tr> 
+  </table>
+</header>
+
+<center>
+  <nav> 
+    <table> 
+      <tr> 
+        <th width="275px"><a href="home.html"><img src="images/hometwo.png" height="40px" title="Home"></a></th> 
+        <th width="275px"><a href="menu.html"><img src="images/meni.png" height="50px" title="Menu" style="mix-blend-mode: lighten;"></a></th> 
+        <th width="275px"><a href="reservation.html"><img src="images/icons8-reserve-48.png" height="40px" title="Reservation"></a></th> 
+        <td width="275px"><a href="media.html"><img src="images/icons8-media-48.png" height="40px" style="margin-left:85px;" title="Media"></a></td> 
+        <td width="275px"><input type="search" style="border-radius:10px; height:30px; width:250px;" placeholder="🔎 Search..."></td> 
+      </tr> 
+    </table> 
+  </nav>
+</center>
+
+<main>
+  <div class="media-section">
+    <h2>Connect With Us</h2>
+    <div class="contact-grid">
+      
+      <div class="contact-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" alt="Facebook">
+        <h3>Facebook</h3>
+        <a href="" target="_blank">Savoria Restaurant</a>
+      </div>
+
+      <div class="contact-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+        <h3>Instagram</h3>
+        <a href="" target="_blank">Savoria Restaurant</a>
+      </div>
+
+      <div class="contact-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5974/5974744.png" alt="Phone">
+        <h3>Mobile</h3>
+        <p>0962 805 7339</p>
+      </div>
+
+      <div class="contact-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/126/126341.png" alt="Telephone">
+        <h3>Telephone</h3>
+        <p>823 222 302 1490</p>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2025 Savoria Restaurant | Good Food, Great Moments</p>
+</footer>
+
+</body>
+</html>

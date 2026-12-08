@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Savoria Restaurant</title>
+<style>
+body{
+  margin: 0;
+  background-color:#2E2E2E;
+}
+header{
+  width:100%;
+  height:180px;
+  background-color: #1A1A1A;
+  font-size: 25px;
+  border:2px solid #D4AF37;
+  color:#dbab0d;
+  font-family: 'Arial', serif;
+  margin-top: 5px; /* only header has top gap */
+}
+#img{
+  mix-blend-mode: lighten;
+}
+nav{
+  width:100%;
+  height:50px;
+  background-color:#1A1A1A;
+  border:2px solid #D4AF37;
+  margin-top: 5px;
+}
+main{
+  width:100%;
+  min-height:200px;
+  background-color:#1A1A1A;
+  border:2px solid #D4AF37;
+  margin-top: 5px; /* gap after nav */
+  font-size: 25px;
+  color:#D4AF37;
+  font-family: 'arial', serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.articles { width: 70%; }
+article{
+  width:95%;
+  min-height: 390px;
+  background-color:#FFF8E7;
+  border:2px solid #D4AF37;
+  color:#B8860B;
+  padding:10px;
+  margin-top: 5px;
+  font-family: 'arial', serif;
+}
+aside{
+  width:400px;
+  height: 815px;
+  background-color:#1A1A1A;
+  border:2px solid #D4AF37;
+  color:#dbab0d;
+  padding:10px;
+  margin-left: 10px;
+  font-family: 'arial', serif;
+}
+footer{
+  width: 100%;
+  height:100px;
+  background-color:#1A1A1A;
+  border:2px solid #D4AF37;
+  color:#dbab0d;
+  font-family: 'arial', serif;
+  padding-top: 20px;
+  margin-top: 5px;
+  text-align: center;
+}
+.content-wrapper {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 5px;
+}
+input, select{
+  background-color: #EAEAEA;
+  border-bottom: 2px solid #D4AF37;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-radius: 15px;
+  padding: 5px 10px;
+}
+.sched{
+  width: 100%;
+  height: 500px;
+  background-color: #1A1A1A;
+  border:2px solid #D4AF37;
+  margin-top: 5px;
+  color:#D4AF37;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.sched table{
+  border-collapse: collapse;
+  width: 100%;
+}
+.sched th{
+  color: white;
+}
+label{
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <table width="100%">
+    <tr>
+      <th width="500px"><img src="images/srlogo2.jpg" alt="this is logo" width="150px" height="150px" id="img"></th>
+      <th>
+        <center><i><h1>Savoria Restaurant</i></h1></center>
+        <center><h5 style="color:#FFF8E7;">GOOD FOOD, GREAT MOMENTS</h5></center>
+      </th>
+    </tr>
+  </table>
+</header>
+
+<center>
+  <nav>
+    <table width="100%">
+      <tr>
+        <th width="275px"><a href="home.html"><img src="images/hometwo.png" height="40px" title="Home"></a></th>
+        <th width="275px"><a href="menu.html"><img src="images/meni.png" height="50px" title="Menu" style="mix-blend-mode: lighten;"></a></th>
+        <th width="275px"><a href="reservation.html"><img src="images/icons8-reserve-48.png" height="40px" title="Reservation"></a></th>
+        <td width="275px"><a href="media.html"><img src="images/icons8-media-48.png" height="40px" style="margin-left:85px;" title="Media"></a></td> <!-- FIXED: closed a tag -->
+        <td width="275px"><input type="search" style="border-radius:10px; height:30px; width:250px;" placeholder="🔎 Search..."></td>
+      </tr>
+    </table>
+  </nav>
+</center>
+
+<main>
+  <center>
+    <p><big><h3>Welcome to Savoria Restaurant!</h3></big>
+    <h4 style="color:white;">Enjoy Delicious meals prepared with fresh ingredients and serve in warm and comfortable atmosphere.</h4> </p>
+  </center>
+</main>
+
+<div class="content-wrapper">
+  <div class="articles">
+    <article>
+      <center>
+        <table>
+          <tr>
+            <th colspan="2" height="50px" width="700px"><i style="font-size: 50px;">Best Seller!</i></th>
+          </tr>
+          <tr>
+            <td style="background-color:#c29f10; border-radius:10px; color:black; padding:10px;"> BEEF DRUM STICK - Our chef's special <br> P2,500.00</td>
+            <th rowspan="4" width="500px"><img src="images/beefstick.png" alt="This is Beef stick" height="250px" style="border-radius:10px"></th>
+          </tr>
+          <tr> <td width="700px" style="color:black;"><b>Opening Hours:</b></td> </tr>
+          <tr> <td height="10px" width="700px" style="color:black;">Monday - Friday: 10:00AM - 9:00PM</td> </tr>
+          <tr> <td height="10px" width="700px" style="color:black;">Saturday - Sunday: 9:00AM - 10:00PM</td> </tr>
+        </table>
+      </center>
+    </article>
+
+    <article id="schedule">
+      <center>
+        <b><i style="font-size:30px;">Table Reservation Form</i></b>
+        <form id="reservationForm">
+          <table>
+            <tr>
+              <th><label for="firstName">First name: </label></th>
+              <th><label for="lastName">Last name: </label></th>
+            </tr>
+            <tr>
+              <th><input type="text" id="firstName" style="height: 30px; width: 250px;" required></th>
+              <th><input type="text" id="lastName" style="height: 30px; width: 250px;" required></th>
+            </tr>
+            <tr>
+              <th><label for="date">Date: </label></th>
+              <th><label for="time">Time: </label></th>
+            </tr>
+            <tr>
+              <th><input type="date" id="date" style="height: 30px; width: 250px;" required> </th>
+              <th><input type="time" id="time" style="height: 30px; width: 250px;" required> </th>
+            </tr>
+            <tr> <th colspan="2"><label for="email"> Email: </label></th> </tr>
+            <tr> <th colspan="2"><input type="email" id="email" style="height: 30px; width: 600px;" required></th> </tr>
+            <tr> <th colspan="2"><label for="guests"><b>No. of Guests</b></label></th> </tr>
+            <tr>
+              <th colspan="2">
+                <select style="height: 30px; width: 600px;" id="guests" required>
+                  <option value="" disabled selected>Select Guests</option>
+                  <option value="1">1 Person</option>
+                  <option value="2">2 People</option>
+                  <option value="4">4 People</option>
+                  <option value="6">6+ People</option>
+                </select>
+              </th>
+            </tr>
+            <tr>
+              <th colspan="2" height="50px">
+                <input type="submit" value="Submit Reservation" style="border-radius:10px; background-color:#D4AF37; height: 50px; width: 250px; cursor:pointer;">
+              </th>
+            </tr>
+          </table>
+        </form>
+      </center>
+    </article>
+  </div>
+
+  <aside>
+    <table>
+      <tr> <td height="100px"><i style="font-size: 30px;"><b>Find us at:</b></i></td> </tr>
+      <tr> <td><iframe src="images/location.png" height="550px" width="390px" style="border-radius:15px; border:2px solid #D4AF37;"></iframe></td> </tr>
+      <tr> <td><br><br>📍🗺️Location: 67 Food street, Cebu city</td> </tr>
+    </table>
+  </aside>
+</div>
+
+<div class="sched">
+  <h3><center>Scheduled Reservations</center></h3>
+  <table id="reservationTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>No. of Guests</th>
+        <th>Table Number</th>
+      </tr>
+    </thead>
+    <tbody id="reservationList"> </tbody>
+  </table>
+</div>
+
+<script>
+document.getElementById("reservationForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let firstName = document.getElementById("firstName").value;
+    let lastName = document.getElementById("lastName").value;
+    let email = document.getElementById("email").value;
+    let date = document.getElementById("date").value;
+    let time = document.getElementById("time").value;
+    let guests = parseInt(document.getElementById("guests").value);
+
+    let fullName = firstName + " " + lastName;
+
+    let tableNumber;
+
+    if (guests >= 1 && guests <= 3) {
+        tableNumber = getAvailableTable(1, 7);
+    }
+    else if (guests >= 4 && guests <= 5) {
+        tableNumber = getAvailableTable(8, 10);
+    }
+    else {
+        tableNumber = getAvailableTable(11, 12);
+    }
+
+    if (tableNumber === null) {
+        alert("Sorry, no table is available for this number of guests.");
+        return;
+    }
+
+    let row = document.createElement("tr");
+
+    row.innerHTML = `
+        <th style="color: #c29f10;">${fullName}</th>
+        <th style="color: #c29f10;">${email}</th>
+        <th style="color: #c29f10;">${date}</th>
+        <th style="color: #c29f10;">${time}</th>
+        <th style="color: #c29f10;">${guests} ${guests == 1 ? "Person" : "People"}</th>
+        <th style="color: #c29f10;">Table ${tableNumber}</th>
+    `;
+
+    document.getElementById("reservationList").appendChild(row);
+
+    document.getElementById("reservationForm").reset();
+
+    alert("Reservation successfully scheduled! Table " + tableNumber + " is reserved.");
+
+});
+
+function getAvailableTable(start, end) {
+
+    let reservedTables = [];
+
+    let rows = document.querySelectorAll("#reservationList tr");
+
+    rows.forEach(function(row) {
+
+        let tableText = row.cells[5].innerText;
+
+        let number = parseInt(tableText.replace("Table ", ""));
+
+        reservedTables.push(number);
+
+    });
+
+    for (let i = start; i <= end; i++) {
+
+        if (!reservedTables.includes(i)) {
+            return i;
+        }
+
+    }
+
+    return null;
+}
+</script>
+
+<footer>
+  <p>© 2025 Savoria Restaurant | Good Food, Great Moments</p>
+</footer>
+
+</body>
+</html>

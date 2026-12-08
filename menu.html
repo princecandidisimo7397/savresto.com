@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Savoria Restaurant</title>
+<style> 
+body{ 
+  margin: 0; 
+  background-color:#2E2E2E; 
+} 
+header{ 
+  width:100%; 
+  height:180px; 
+  background-color: #1A1A1A; 
+  font-size: 25px; 
+  border:2px solid #D4AF37; 
+  color:#dbab0d; 
+  font-family: 'Arial', serif; 
+  margin-top: 5px; 
+} 
+#img{ 
+  mix-blend-mode: lighten; 
+} 
+nav{ 
+  width:100%; 
+  height:50px; 
+  background-color:#1A1A1A; 
+  border:2px solid #D4AF37; 
+  margin-top: 5px; 
+} 
+main{ 
+  width:100%; 
+  min-height:800px; 
+  background-color:#1A1A1A; 
+  border:2px solid #D4AF37; 
+  margin-top: 5px; 
+  font-size: 18px; 
+  color:#D4AF37; 
+  font-family: 'arial', serif; 
+  padding: 20px; 
+  box-sizing: border-box; 
+} 
+.menu-title {
+  text-align: center;
+  font-size: 40px;
+  color: #D4AF37;
+  border-bottom: 3px solid #D4AF37;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.recipe-card {
+  background-color: #FFF8E7;
+  border: 2px solid #D4AF37;
+  border-radius: 10px;
+  padding: 20px;
+  color: #1A1A1A;
+}
+.recipe-card h3 {
+  color: #B8860B;
+  font-size: 22px;
+  margin: 0 0 10px 0;
+  border-bottom: 1px dashed #D4AF37;
+  padding-bottom: 5px;
+}
+.recipe-card p {
+  font-size: 16px;
+  margin: 0;
+  color: #333;
+}
+footer{ 
+  width: 100%; 
+  height:100px; 
+  background-color:#1A1A1A; 
+  border:2px solid #D4AF37; 
+  color:#dbab0d; 
+  font-family: 'arial', serif; 
+  padding-top: 20px; 
+  margin-top: 5px; 
+  text-align: center; 
+} 
+</style>
+</head>
+<body> 
+
+<header> 
+  <table width="100%"> 
+    <tr> 
+      <th width="500px"><img src="images/srlogo2.jpg" alt="this is logo" width="150px" height="150px" id="img"></th> 
+      <th> 
+        <center><i><h1>Savoria Restaurant</i></h1></center> 
+        <center><h5 style="color:#FFF8E7;">GOOD FOOD, GREAT MOMENTS</h5></center> 
+      </th> 
+    </tr> 
+  </table> 
+</header> 
+
+<center> 
+  <nav> 
+    <table width="100%"> 
+      <tr> 
+        <th width="275px"><a href="home.html"><img src="images/hometwo.png" height="40px" title="Home"></a></th> 
+        <th width="275px"><a href="menu.html"><img src="images/meni.png" height="50px" title="Menu" style="mix-blend-mode: lighten;"></a></th> 
+        <th width="275px"><a href="reservation.html"><img src="images/icons8-reserve-48.png" height="40px" title="Reservation"></a></th> 
+        <td width="275px"><a href="media.html"><img src="images/icons8-media-48.png" height="40px" style="margin-left:85px;" title="Media"></a></td> 
+        <td width="275px"><input type="search" style="border-radius:10px; height:30px; width:250px;" placeholder="🔎 Search..."></td> 
+      </tr> 
+    </table> 
+  </nav> 
+</center> 
+
+<main>
+  <h2 class="menu-title"> Savoria's Filipino Dishes</h2>
+  
+  <div class="recipe-grid">
+    
+    <div class="recipe-card">
+      <h3>1. Beef drum stick</h3>
+      <img src="images/beefstick.png" alt="Beef drum stick" height="300px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>2. Kare-kare</h3>
+      <img src="images/karekare.jpg" alt="Beef drum stick" height="170px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>3. Menudo</h3>
+      <img src="images/menudo.jpg" alt="Beef drum stick" height="170px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>4. Dinuguan</h3>
+      <img src="images/dinuguan.jfif" alt="Beef drum stick" height="200px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>5. Ginisang Ampalaya</h3>
+      <img src="images/ginisang-ampalaya-at-hipon-8.jpg" alt="Beef drum stick" height="300px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>6. Halo-halo</h3>
+      <img src="images/halohalo.jpg" alt="Beef drum stick" height="250px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>7. Tinolang Manok</h3>
+      <img src="images/tinola.jpg" alt="Beef drum stick" height="270px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>8. Pinakbet</h3>
+      <img src="images/pinakbit.jfif" alt="Beef drum stick" height="270px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>9. Ginisang Talong</h3>
+      <img src="images/ginisangtalong.jpg" alt="Beef drum stick" height="150px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>10. Tortang Talong</h3>
+      <img src="images/Tortangtalong.jpg" alt="Beef drum stick" height="180px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>11. Ginisang monggo</h3>
+      <img src="images/mongo.jfif" alt="Beef drum stick" height="160px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>12. Juicy Pork Chop</h3>
+      <img src="images/Baked-Pork-Chops.jpg" alt="Beef drum stick" height="300px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>13. Fried Chicken</h3>
+      <img src="images/fried-chicken-5.jpg" alt="Beef drum stick" height="300px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>14. Utan Cebuano</h3>
+      <img src="images/utan.avif" alt="Beef drum stick" height="180px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>15. Adobo</h3>
+      <img src="images/adobo.webp" alt="Beef drum stick" height="210px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>16. Sinigang na Baboy</h3>
+      <img src="images/sinigang.jfif" alt="Beef drum stick" height="300px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>17. Lechon Kawali</h3>
+      <img src="images/kawali.webp" alt="Beef drum stick" height="270px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>18. Pancit Canton</h3>
+      <img src="images/pancit-canton.webp" alt="Beef drum stick" height="270px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>19. Lumpia</h3>
+      <img src="images/lumpia.jpg" alt="Beef drum stick" height="205px">
+    </div>
+
+    <div class="recipe-card">
+      <h3>20. Bicol Express</h3>
+      <img src="images/Bicol-Express-Recipe-1.jpg" alt="Beef drum stick" height="270px">
+    </div>
+
+  </div>
+</main>
+
+<footer> 
+  <p>© 2025 Savoria Restaurant | Good Food, Great Moments</p> 
+</footer> 
+
+</body> 
+</html>
